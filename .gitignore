@@ -5,3 +5,7 @@ config.toml
 .Rproj.user
 
 output
+
+envs/png
+envs/pkl
+envs/lp
